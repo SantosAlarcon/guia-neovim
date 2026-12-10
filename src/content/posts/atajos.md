@@ -346,3 +346,31 @@ description: Aquí se muestran los atajos de teclado que se pueden utilizar en e
     </tbody>
 </table>
 
+<h2>Multicursores</h2>
+<table id="tabla">
+    <thead>
+        <tr>
+            <th>Combinación</th>
+            <th>Descripción</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td><kbd>Q</kbd></td>
+            <td>Añade un nuevo cursor en la posición actual</td>
+        </tr>
+        <tr>
+            <td><kbd>Ctrl + Botón izquierdo del ratón</kbd></td>
+            <td>Añade un nuevo cursor en la posición actual del click</td>
+        </tr>
+        <tr>
+            <td><kbd>zq {movimiento}</kbd></td>
+            <td>Añade varios cursores en función del movimiento hasta el final del búfer</td>
+        </tr>
+        <tr>
+            <td><kbd>CTRL+L</kbd></td>
+            <td>Borra todos los cursores del búfer</td>
+        </tr>
+    </tbody>
+</table>
+

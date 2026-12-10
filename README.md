@@ -25,4 +25,4 @@ lector.
 - 🚀 Construido en **Astro**, con algunos componentes de **React**.
 - View Transitions de **Astro**
 - 📃 Documentación breve, concisa y con buen sentido del humor.
-- Está actualizado a **Astro 6** y adaptado a **Neovim 0.12**.
+- Está actualizado a **Astro 6** y adaptado a **Neovim 0.13**.
